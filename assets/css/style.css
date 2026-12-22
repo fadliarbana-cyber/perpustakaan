@@ -113,3 +113,14 @@ input[type=text] {
 form.inline {
     display: inline;
 }
+
+nav .kanan {
+    color: #fff;
+}
+
+input[type=number],
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 16px;
+}
